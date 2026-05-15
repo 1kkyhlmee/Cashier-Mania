@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kasir Sederhana & History</title>
+    <link rel="stylesheet" href="/views/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="vertical-title">
+            C<br>A<br>L<br>C<br>U<br>L<br>A<br>T<br>O<br>R<br>
+            <br>
+            R<br>I<br>S<br>O<br>L<br>
+            <br>
+            M<br>A<br>N<br>I<br>A
+        </h1>
+        <div class="content-cards" style="display: flex; gap: 20px;">            
+        </div>
+    </div>
+</div>
+
+    <div class="container">
+    <div class="kasir-card">
+        <h3>Input Transaksi</h3>
+        <input type="text" id="nama" placeholder="Nama Pembeli">
+        <input type="number" id="harga" placeholder="Harga Barang (Rp)">
+        <input type="number" id="jumlah" min="1" placeholder="Jumlah Beli">
+        <input type="number" id="bayar" placeholder="Uang Bayar (Rp)">
+        <button onclick="tambahtb_kasir()">Simpan & Cetak</button>
+    </div>
+
+    <div class="history-card">
+        <h3>Riwayat Transaksi</h3>
+        <div class="total-row">
+        <table id="tabelHistory">
+            <thead>
+                <tr>
+                    <th>Waktu</th>
+                    <th>Pembeli</th>
+                    <th>Total</th>
+                    <th>Jumlah</th>
+                    <th>Bayar</th>
+                    <th>Kembali</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+        </div>
+    </div>
+</div>
+
+<script>
+    function tambahtb_kasir() {
+        // Ambil Data
+        const nama = document.getElementById('nama').value;
+        const harga = document.getElementById('harga').value;
+        const jumlah = document.getElementById('jumlah').value;
+        const bayar = document.getElementById('bayar').value;
+
+        if(!nama || !harga || !jumlah || !bayar) {
+            alert("Harap isi semua field!");
+            return;
+        }
+
+        const total = harga * jumlah;
+        const kembali = bayar - total;
+        const waktu = new Date().toLocaleTimeString('id-ID');
+
+        // Tambahkan ke Tabel History
+        const tabel = document.getElementById('tabelHistory').getElementsByTagName('tbody')[0];
+        const row = tabel.insertRow(0); // Tambah di baris paling atas
+
+        row.innerHTML += `
+            <td>${waktu}</td>
+            <td>${nama}</td>
+            <td class="total-row">Rp ${total.toLocaleString()}</td>
+            <td> ${jumlah}</td>
+            <td>Rp ${parseInt(bayar).toLocaleString()}</td>
+            <td>Rp ${kembali.toLocaleString()}</td>
+        `;
+
+        // Reset Form
+        document.getElementById('nama').value = '';
+        document.getElementById('harga').value = '';
+        document.getElementById('jumlah').value = '';
+        document.getElementById('bayar').value = '';
+    }
+</script>
+
+</body>
+</html>

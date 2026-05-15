@@ -1,0 +1,177 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #696969;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.kasir-card {
+    background: #708090;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* Agar padding tidak merusak lebar */
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.struk {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 2px dashed #ddd;
+    display: none; /* Sembunyi sebelum dihitung */
+}
+
+.struk p {
+    margin: 5px 0;
+    font-weight: bold;
+    color: #333;
+}
+
+#total-text {
+    color: #28a745;
+}
+
+#kembali-text {
+    color: #dc3545;
+}
+
+ /* Panel Input */
+.kasir-card {
+     background: #A9A9A9; 
+     padding: 20px; 
+     border-radius: 10px; 
+     shadow: 0 4px 6px rgba(0,0,0,0.1); 
+     width: 300px; 
+     height: fit-content; 
+}
+
+ .container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; 
+}
+
+
+.history-card{
+    background: #A9A9A9;
+    border-radius: 10px;
+    width: 600px;
+}
+
+.history-card h3{
+    margin-left: 10px;
+} */
+
+.tabelHistory{
+    border-radius: 6px;
+    background: #A9A9A9;
+    width: 700px;
+}
+
+/* Panel History */
+
+input { 
+    width: 100%; 
+    padding: 10px; 
+    margin: 8px 0; 
+    border: 1px solid #ddd; 
+    border-radius: 5px; 
+    box-sizing: border-box; 
+}
+button {
+    width: 100%; 
+    padding: 10px;
+    background: #28a745; 
+    color: white;
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-weight: bold; 
+}
+
+table {
+     width: 100%;
+     height: 100%; 
+     border-collapse: collapse; 
+     margin-top: 15px; 
+}
+
+th, td {
+     padding: 12px; 
+     text-align: center; 
+}
+
+th { 
+    background-color: #f2f2f2; 
+}
+
+.total-row {
+     font-weight: bold;
+      color: black; 
+}
+
+#vertical-title {
+    text-align: center;
+    line-height: 1.2;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #333; /* Sesuaikan warna */
+    margin-top: 0;
+}
+
+.main-wrapper {
+    gap: 15px;
+    display: flex;
+    flex-direction: row; /* Membuat judul dan kartu berjejer ke samping */
+    align-items: flex-start;
+    justify-content: center;
+    margin-top: 50px;
+}
